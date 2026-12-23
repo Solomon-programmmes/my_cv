@@ -1,0 +1,18 @@
+.content-grid > * {
+  grid-column: 2; /* middle column */
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr [content] minmax(0, 1300px) 1fr;
+
+  margin: 6rem;
+}
+
+.content-padding {
+  padding-inline: max(1rem, 50% - var(--content-width) / 2);
+}
+
+.full-bleed {
+  grid-column: 1/-1;
+}
